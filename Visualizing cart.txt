@@ -1,0 +1,50 @@
+stacked bar chart
+stacked column chart
+clustered bar chart
+clustered column chart
+100% stacked bar chart
+100% stacked column chart
+line chart
+area chart 
+stacked area chart
+100% stacked area chart
+line and stacked column chart
+line and clustered column chart
+ribbon chart
+waterfall chart
+funnel
+scatter chart
+pie chart
+donut chart
+tree map
+map
+filled map
+azure maps
+gauge
+card
+multi row card
+KPI
+slicer
+table
+matrix
+R script visual
+python visual
+key influencers
+decomposition tree
+Q & A
+narrative
+goals(preview)
+paginated report
+button slicer
+text slicer
+list slicer
+image
+ArcGIS for power BI
+power apps for power Bi
+power automate for power BI
+
+
+ 
+
+
+

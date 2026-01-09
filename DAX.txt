@@ -1,0 +1,67 @@
+/ %
+number system
+decimal number base 10  (0,1,2,3,4,5,6,7,8,9)
+binary number   base 2   (0,1)
+octal            base 8   (0,1,2,3,4,5,6,7)
+hexa decimal      base 16   (0....9,A,B,C,D,E,F)
+
+
+measure
+SUM
+MIN
+MAX
+AVERAGE
+COUNT         entire data
+DISTINTCOUNT  duplicates
+
+KPI key performance indicator
+NOW            Current date and time
+TODAY          current date
+
+column
+DAY
+MONTH
+YEAR
+EDATE   end of date/effective date
+EOMONTH end of the month
+QUARTER
+IF
+
+Logical
+AND if both condition satisfied it will execute true or else false
+
+OR  if any one condition satisfied it will execute true or else false
+
+NOT reverse
+true -> false
+false -> true
+
+condition or decision making
+if   execute on condition if it is true
+
+if else  execute if true if not it will execute false
+
+else if ladder
+step by step condition once it reaches the goal it will stop
+
+nested if
+multiple choice
+
+switch case
+choose particular case  it will execute that statement
+
+ concatenate=CONCATENATE(finacial[],fina[])
+
+status = IF(AND(financials[Gross Sales]>500000,financials[Sales]>500000),"high","low")
+DAX function
+date and time -> day,month,....
+filter  -> CALCULATE   FILTER    SELECTEDVALUE
+text   -> CONCATENATE , LEFT , RIGHT , UPPER , LOWER
+aggregation -> sum.....
+logical function -> AND....
+
+
+CALCULATE
+gertotalsales=CALCULATE(SUM(fin[sales]),fin[contr]="germeny")
+
+decavgsales=CALCULATE(AVERAGE(fi[mon name]="dece",fin[cont]="fr")
